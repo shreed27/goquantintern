@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.yarn/
+package-lock.json
+yarn.lock
+
+# Build outputs
+target/
+dist/
+build/
+*.so
+*.rlib
+
+# Environment
+.env
+.env.local
+.DS_Store
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# Solana
+test-ledger/
+.anchor/
+*.key
+
+# Node
+.next/
+.nuxt/
